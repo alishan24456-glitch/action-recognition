@@ -1,0 +1,4 @@
+opencv-python-headless>=4.8
+numpy>=1.24
+torch>=2.0  # CPU wheel is fine
+torchvision>=0.15
